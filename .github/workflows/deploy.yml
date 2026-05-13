@@ -6,12 +6,11 @@ on:
       - main
 
 jobs:
-  deploy:
+  build:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Checkout Code
-        uses: actions/checkout@v3
+      - uses: actions/checkout@v3
 
-      - name: Test Pipeline
-        run: echo "CI/CD pipeline working!"
+      - name: Test CI Pipeline
+        run: echo "GitHub Actions pipeline is working!"
